@@ -25,3 +25,6 @@ Als Grundlage wurde Ember-paper gewählt, welches über diverse Kompenten, wie A
 
 
 ## Commandline tool (to be implemented)
+# Entity Relationship Diagram (ERD)
+[SVG](https://mathphys.fsk.uni-heidelberg.de/~marius/erdiagramm.svg)
+[PNG](https://mathphys.fsk.uni-heidelberg.de/~marius/erdiagramm.png)
