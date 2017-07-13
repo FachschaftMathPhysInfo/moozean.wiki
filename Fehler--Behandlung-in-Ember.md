@@ -1,0 +1,1 @@
+Immer `.save().then(null,this.ajaxError.bind(this))` (`null` möglicherweise durch eigenes Callback ersetzen.) Dies ist nötig, um die automatische Fehlerbehandlung zu behandeln.
